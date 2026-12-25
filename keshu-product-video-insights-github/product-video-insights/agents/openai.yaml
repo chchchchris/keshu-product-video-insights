@@ -1,0 +1,6 @@
+interface:
+  display_name: "科叔帮你做视频分析"
+  short_description: "从产品使用视频中发现用户痛点、隐性需求和设计机会"
+  default_prompt: "请用 $product-video-insights 分析这段产品使用视频，标明关键行为的时间点，区分观察与推测，并根据证据提出最多三个值得验证的设计方向。"
+policy:
+  allow_implicit_invocation: true
